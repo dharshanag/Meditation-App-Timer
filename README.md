@@ -2,6 +2,19 @@
 
 A simple and elegant meditation timer app built with SwiftUI for iOS.
 
+## Screenshots
+
+<div align="center">
+  <img src="Screenshots/Screenshot%202025-08-04%20at%205.00.51%E2%80%AFPM.png" width="250" alt="Light Mode Home Screen">
+  <img src="Screenshots/Screenshot%202025-08-04%20at%205.01.00%E2%80%AFPM.png" width="250" alt="Dark Mode Home Screen">
+  <img src="Screenshots/Screenshot%202025-08-04%20at%205.01.11%E2%80%AFPM.png" width="250" alt="Timer Running">
+</div>
+
+<div align="center">
+  <img src="Screenshots/Screenshot%202025-08-04%20at%205.01.21%E2%80%AFPM.png" width="250" alt="Silent Only Mode">
+  <img src="Screenshots/Screenshot%202025-08-04%20at%205.01.31%E2%80%AFPM.png" width="250" alt="Welcome Message">
+</div>
+
 ## Features
 
 - **Dual Meditation Modes**: Silent meditation and Mantra meditation phases
